@@ -1,0 +1,15 @@
+{
+  "name": "fivem-lua-denetim",
+  "version": "1.0.0",
+  "description": "FiveM Lua sozdizimi denetimi (CfxLua backtick destekli) + guvenlik kontrol listesi ve aday tarayici",
+  "license": "MIT",
+  "author": "M250 Development",
+  "bin": { "ck": "src/ck.js", "tara": "src/tara.js" },
+  "scripts": {
+    "ck": "node src/ck.js",
+    "tara": "node src/tara.js",
+    "test": "node test/test.js"
+  },
+  "dependencies": { "luaparse": "^0.3.1" },
+  "engines": { "node": ">=18" }
+}
